@@ -1,0 +1,9 @@
+﻿{
+  "name": "Hardpage",
+  "searched": true,
+  "queries": [
+    { "query": "Daytape journal app", "result": "taken: DayTape, a voice journal app on iOS (daytape.ai). Rejected." },
+    { "query": "Daystub journal app", "result": "taken: DayStub, a to-do, journal and sketchbook app (daystub.app). Rejected." },
+    { "query": "\"Hardpage\" journal diary app", "result": "no journal or diary product; only NV Hardpage, a defunct 2004 graphics-driver tweak tool. Kept." }
+  ]
+}

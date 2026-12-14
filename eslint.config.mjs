@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Kit files copied unchanged from the design-taste-frontend skill.
+    "public/assets/**",
   ]),
 ]);
 

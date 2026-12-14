@@ -39,3 +39,8 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# design skill gate state and analyzer output (local only)
+/.taste-skill/
+
+.env.local
